@@ -1,11 +1,35 @@
-<html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Información de Participantes</title>
+<style>
+  /* Estilos para los recuadros */
+  .recuadro {
+    border: 1px solid #000;
+    padding: 10px;
+    margin-bottom: 10px;
+    width: 300px;
+  }
+</style>
+</head>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-40a06b23-7fff-355f-d83b-39bbf9a16d43"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:13.999999999999998pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: 12pt;padding-left: 18pt;" aria-level="2"></li></ol><div dir="ltr" style="margin-left:35.15pt;" align="left">
-Nombre |  
--- | --
-Rol |  
-nick de github |  
 
-</div><br /><p dir="ltr" style="line-height:1.2;margin-left: 35.4pt;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:10pt;font-family:Arial,sans-serif;color:#0000ff;background-color:transparent;font-weight:400;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Relación de personas involucradas en el desarrollo del sistema, con información de contacto.</span></p><p dir="ltr" style="line-height:1.2;margin-left: 35.4pt;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:10pt;font-family:Arial,sans-serif;color:#0000ff;background-color:transparent;font-weight:400;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Esta información es útil para que el gestor del proyecto pueda localizar a todos los participantes y recabar la información necesaria para la obtención de requisitos, validaciones de seguimiento, etc.</span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
+<div class="recuadro">
+  <h2>Nombre:</h2>
+  <p>Aquí va el nombre</p>
+</div>
+
+<div class="recuadro">
+  <h2>Rol:</h2>
+  <p>Aquí va el rol</p>
+</div>
+
+<div class="recuadro">
+  <h2>Github:</h2>
+  <p>Aquí va el nick de Github</p>
+</div>
+
 </body>
 </html>
