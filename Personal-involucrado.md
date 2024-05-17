@@ -1,19 +1,16 @@
-
-
-<div class="recuadro">
+<div>
   <h2>Nombre:</h2>
-  <p>Aquí va el nombre</p>
+  <p> </p>
 </div>
 
-<div class="recuadro">
+<div>
   <h2>Rol:</h2>
-  <p>Aquí va el rol</p>
+  <p> </p>
 </div>
 
-<div class="recuadro">
+<div >
   <h2>Github:</h2>
-  <p>Aquí va el nick de Github</p>
+  <p> </p>
 </div>
 
-</body>
-</html>
+
