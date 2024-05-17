@@ -14,9 +14,10 @@ Las funcionalidades deben estar organizadas de manera que el cliente o cualquier
 <tr>
     <td>Habilidades</td> <td>Fila 3</td>
   </tr>
-</table><tr>
-    <td>Actividades</td> <td>Fila 1</td>
+<tr>
+    <td>Actividades</td> <td>Fila 4</td>
   </tr>
+</table>
 
 
 
