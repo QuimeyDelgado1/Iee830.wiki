@@ -16,7 +16,7 @@ Para cada producto de software debe especificarse lo siguiente:
 * Definición del interfaz: contiendo y formato
 ## 3.1.4 Interfaces de comunicación
 Describir los requisitos del interfaces de comunicación si hay comunicaciones con otros sistemas y cuales son las protocolos de comunicación.
-## Requisitos funcionales —----usaremos historias de usuarios
+## 3.2 Requisitos funcionales —----usaremos historias de usuarios
 
 Definición de acciones fundamentales que debe realizar el software al recibir información, procesarla y producir resultados. 
 
