@@ -3,18 +3,18 @@ Debe contener una lista detallada y completa de los requisitos que debe cumplir 
 ## Requisitos comunes de los interfaces
 
 Descripción detallada de todas las entradas y salidas del sistema de software.
-## Interfaces de usuario
+## 3.1.1 Interfaces de usuario
 
 Describir  los requisitos del interfaz de usuario para el producto. Esto puede estar en la forma de descripciones del texto o pantallas del interfaz. Por ejemplo posiblemente el cliente ha especificado el estilo y los colores del producto. Describa exacto cómo el producto aparecerá a su usuario previsto.
-## Interfaces de hardware
+## 3.1.2 Interfaces de hardware
 Especificar las características lógicas para cada interfaz entre el producto y los componentes de hardware del sistema. Se incluirán características de configuración.
-## Interfaces de software
+## 3.1.3 Interfaces de software
 Indicar si hay que integrar el producto con otros productos de software.
 Para cada producto de software debe especificarse lo siguiente:
 * Descripción del producto software utilizado
 * Propósito del interfaz
 * Definición del interfaz: contiendo y formato
-##Interfaces de comunicación
+## 3.1.4 Interfaces de comunicación
 Describir los requisitos del interfaces de comunicación si hay comunicaciones con otros sistemas y cuales son las protocolos de comunicación.
 ## Requisitos funcionales —----usaremos historias de usuarios
 
