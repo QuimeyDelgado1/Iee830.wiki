@@ -1,3 +1,7 @@
+# Especificación de requisitos de software
+
+# Proyecto:
+
 # Contenido
 
 ## [1 Introduccion](https://github.com/QuimeyDelgado1/Iee830/wiki/1-Introducci%C3%B3n)
