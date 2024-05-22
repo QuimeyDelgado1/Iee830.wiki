@@ -1,12 +1,12 @@
 <table>
   <tr>
-    <td>Nombre</td> <td> Columna 1</td>
+    <td>Nombre</td> <td> Quimey Delgado</td>
 </tr>
 <tr>
     <td>Rol</td> <td> Columna 2  </td>
 </tr>
 <tr>
-    <td>Git Hub</td> <td> Columna 3   </td>
+    <td>Git Hub</td> <td> QuimeyDelgado1  </td>
 </tr>
 
 
